@@ -296,3 +296,7 @@ node lib/doc-generator.js \
 This automation framework is part of the Dinaverse sovereign lab ecosystem.
 
 *Autonomous by design. Documented by AI. Deployed with confidence.*
+
+## License
+
+See [LICENSING.md](LICENSING.md) for file-level licensing scope.
